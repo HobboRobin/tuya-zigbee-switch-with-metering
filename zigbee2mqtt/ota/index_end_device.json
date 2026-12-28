@@ -210,13 +210,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/BOARD__MHCOZY_TS0004_1_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/BOARD__MHCOZY_TS0004_1_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45631,
     "manufacturerCode": 4417,
-    "sha512": "1a543590218424f24b5b26dcb0d8f3b572e7343cb1fbda89a374468d4eda2278d761f2adc3c0aef60539c26aa9c03139b6fcdfb0d465cd29e6ecc9f5af9a0d0b",
+    "sha512": "445eee98e669d4913a20e3c1e9f83cebdb0d69847491e28618578a5133a9e3d8848c6f1c185d44428896e312e7d6aaf0fa151ec14d1b443b18b60aa5390d99d3",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3210_imaccztn",
@@ -224,13 +224,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/BOARD__MHCOZY_TS0004_1_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/BOARD__MHCOZY_TS0004_1_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 2050,
     "manufacturerCode": 4417,
-    "sha512": "96ebb62a7121a22b56ab900d9830d1ccd8134e2ce3b997e6ddf09566aaadebd242caa40902001115889b1df4e7795191077674045585f66374359db874314c69",
+    "sha512": "bb87aa3fc50510a2ed89970655cd19449d7a220025e9d152dfc439bae5db5c33732db0b6976dc2c6862928cdf614fd19442cc38bd2c5095be31d9e1ddff382f7",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3210_imaccztn",
@@ -238,13 +238,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/BOARD__MHCOZY_TS0004_2_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/BOARD__MHCOZY_TS0004_2_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45594,
     "manufacturerCode": 4417,
-    "sha512": "42ce5146c497602bcea57872cf96aba45e68d42ae51b12fbec9c5c45e9d8802b5bd571dadfb44cdeebc6452dad4c567c52e3f4fab0d1ba9e97312edaf35b8112",
+    "sha512": "48bc31b6db87437e87785a28a333c2a346e7ffd9143c52070de2f2557cc87e2c704aa9583819ec8edf18b11769d65ebb5b0dba08656032681c12ed5c218cf720",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_u3oupgdy",
@@ -252,13 +252,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/BOARD__MHCOZY_TS0004_2_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/BOARD__MHCOZY_TS0004_2_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "c3a214a5fc0086e7c4967f7feb71f083c5fa7c592d04f71864240d3fa0f9b53314c449e83ae037203b35205c18562aa4e339d913d88e2bf7ebe4bab53db3ca62",
+    "sha512": "b42973dd3f9754baa088ee7e048c504b95a2497131d57e1562880612065d008cbee7016d640bf2bb4f16bafd065f495cb1155ff6e650424b8e6da7f7345b63fc",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_u3oupgdy",
@@ -266,13 +266,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_AUBESS_TS0001_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_AUBESS_TS0001_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43531,
     "manufacturerCode": 4417,
-    "sha512": "e8cf7ffda4758112b61a5cf8e785f223c82bb13f01ce2654ef73744183eb4140d610fa6ab2ababd0432e929108a0f8b4ffb3175b4ce513b6131e0eca78d37dcc",
+    "sha512": "e9102c8c4d9c2ad69e01236eeb036676f07e68248f673ac51e4eb37ef3fe4ac7baa933f51b200f035228d5fb591a1b34861fcc0eb55f6950ba6ee80cd450747b",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_46t1rvdu",
@@ -281,13 +281,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_AUBESS_TS0001_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_AUBESS_TS0001_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "9ee9c6316b1e1bf213b401c18e5aa22b1e39fec36b62656e4419e50ed6ab86694af6dccfd66bce186b51fb426d919671086f550cae7ebc7ae019e928204d4586",
+    "sha512": "b2947eb2d430b8c21d97fad851dda490da91d7edfdda189056197126c9e9e0a32352029208315cdafc4787ae53f37ac8c7253d439ddffd95ae5d5f0437d7751d",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_46t1rvdu",
@@ -296,13 +296,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_AVATTO_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_AVATTO_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43537,
     "manufacturerCode": 4417,
-    "sha512": "3dddd59112fdfa1cc61f6edd8b96a2e39f17060dc25de000360819656b07945f9b3d3a4c2d9db710a806de6c62d4892c3bf241a8f78ea42f9ca2d6816771956f",
+    "sha512": "11cb0c9a769e408dbf9efb5b1a0cefb703cbacda897faa4393ed6fd62372eb035adb92c7a44411d3fd6e4b8c5cdaece3e2fa6f4bbe56beede6eb332ebafe6cb0",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_hbxsdd6k",
@@ -311,13 +311,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_AVATTO_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_AVATTO_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "6a9edce7d140ab7b64086ad8e50a21f774a90ce24c7a972bb4ba31f2721236fd2eedb5ebb0be46ea8c6f2f6f5469e14509449e02b69fc1763082439a8cff3e90",
+    "sha512": "41655010dff5963ce1349f9211ea7cd06ed9c62f92431b7c6ae591a2851c1bdc3ae7bb5c07fa80e77cc7a3ffa6b0694393152f82a858ea45530776b2fcec3eb4",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_hbxsdd6k",
@@ -326,13 +326,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_AVATTO_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_AVATTO_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43530,
     "manufacturerCode": 4417,
-    "sha512": "f3c46bbeb0c204c727037c3e5931ac45a4cbe924df0acbe23d3bdc4d54ed34299ef0ad149d89754a904e9b14daad08c402d846b4579a13eeed75a916087cd247",
+    "sha512": "a5abe7fc477637775aa60ff587e6a5b0479d56bcdba6680b37b59b9e3a0d3e3dc5fe92f211afa7944048b1196f1f40c1fe3fb7caf4ca014c6848ce96c32da9a2",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ljhbw1c9",
@@ -341,13 +341,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_AVATTO_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_AVATTO_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "08a6a005b5e4b1441425e6195189790d60835ce9ee0d7b8bb48c54df82d021ac0da3e520174586e353a1480e850bb5eb387d0b3e67125ec4abd04620dd262a3e",
+    "sha512": "1460e809ec425bb2618c545ff4fee55b36747f3bd880567444d18b9d118c7c62546595ca80b8442ebec4ba92d339bb68870c72485009b7f53cd5018cd89a6842",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ljhbw1c9",
@@ -356,13 +356,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_AVATTO_TS0012_1_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_AVATTO_TS0012_1_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43613,
     "manufacturerCode": 4417,
-    "sha512": "e3f825304959888f9a46b434c41ab383186d12863109824a20d77db406c98af0d3b1e513d69ff8b9b00cb495227e6d22fcb3fdecf9da73fab8b882a4a53bf0ef",
+    "sha512": "7ff490df3c6792b5519574e91e8f8d5ea096a6a26c838d09cee8be5babb70f08c66676500acf44c9b7ad7b23cc75131dc17e3f5bd65b505277112f476a2c30af",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_kpatq5pq",
@@ -370,13 +370,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_AVATTO_TS0012_1_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_AVATTO_TS0012_1_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "4132ce9de284433eda4ca13008d639d2063f9316a0655c09acb546b183e138e340562bf5eb071d832c7192c56390f49a995bb83896bae26a7bcdb745cba70e49",
+    "sha512": "7663d54b448047eab236ddb5950f72533d3bd1a2e213e408bb489962daad388dca97913d545136291e6d9af1d3c0ffd185cadaad496017ce20d1f5e235108553",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_kpatq5pq",
@@ -384,13 +384,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_AVATTO_TS0013_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_AVATTO_TS0013_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43552,
     "manufacturerCode": 4417,
-    "sha512": "e5c07425d779b54d063cadd84b83cfb1f69e4e00fa26709539a60dde7f2762eb3448cc17100b00921f3c60afae8ad83045c80e81750e72771c531c9f16ba8326",
+    "sha512": "08cf4bfb7a5c43c1af6adc35a0d953bf12a3b139169882725236d4015405a4edc1dd785876251b1d7ec572537ae95bc5c0721ab112508cfb590e31e6d5de09fc",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_avotanj3",
@@ -398,13 +398,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_AVATTO_TS0013_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_AVATTO_TS0013_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "25b1e55217d2904c9e459255b073b6efa15dd80eabd032c8011f45d4718d45e6a651d25c8b01ca4489d86f158ccb3289a8d9ad7f194d60edcea2ae07df629c3c",
+    "sha512": "abb714fbed1dd9cf15012899b3ef95b50ff3909d40234cf40c2b71160bde5372e8a792befaf665f91a57d02661e5abc07b6b335b3b10de2dddcfbf4b997612e4",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_avotanj3",
@@ -412,13 +412,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_EKF_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_EKF_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45592,
     "manufacturerCode": 4417,
-    "sha512": "5cc2a46aed10d83118416c88071147935a2aaff11ef3393762649e030fb20ce0afd52974538d2567278b60ae0fd60a1c34fdf7391712c4b9e465d05a4bde3159",
+    "sha512": "b5d6e19cefc3c3867e7f72f223e82a2051f86494308f470cded8ce94eab9a07503b222c1629001e3b0ecd6af5acb846c0128e8e7f3959428673e9eb7326f41c3",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_num4zd6s",
@@ -426,13 +426,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_EKF_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_EKF_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "bcc824bb1e8a6905784700bfb76e80720f63e80e252d5b0eb5562f25f1787e611eea3ee5869960b61969447334f8edc15be5c7facbb7613bfc9c0641a1e85aba",
+    "sha512": "7f478c288544200a65eada271370a316c3c411f6dffaa387ecec890e84186240f4797a448682a5a00417602c5b612f5db86fd0bc161161b6c43ec2ea325c291e",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_num4zd6s",
@@ -440,13 +440,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_FARYLINK_L_TS0001_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_FARYLINK_L_TS0001_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43617,
     "manufacturerCode": 4417,
-    "sha512": "0fd9d3f71c475534794213545fdc75cc4292c6ad153e39235a3c57b6e597b910dfe50b78150dd8c483a60f51a1a9fba9d7c29dc626b56bce0d0dbf384faf20b6",
+    "sha512": "4888c0afd6ea3648c5be0bba783213cc7e847a03b9a835b1f83d325fc3186cd4c8e33d688cb3333236d3f79f2e15b757af98eebda3332bac064d1d1814f217f3",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qlhs2kqr",
@@ -454,13 +454,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_FARYLINK_L_TS0001_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_FARYLINK_L_TS0001_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "5b62a7c2e956e7b36d50ffd340a0b104bdb906469458b7f9d61c40e0084b7c50b2aee6550ae66b5609efca383a1fe58c66c6f7bab3a9d15755541ea3d5a7bd07",
+    "sha512": "936c48cb6b79059e0299b6c02b07017a909525560c48231e0e344e288f685d6b72a8c87b666840570fb0a5d132253c017a06c9e3fac67085784aa5d1a74a8c09",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qlhs2kqr",
@@ -468,13 +468,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_GIRIER_B_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_GIRIER_B_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43615,
     "manufacturerCode": 4417,
-    "sha512": "bcb101989c59ad434c7d1d39cd0be6364bd4411760bea300ceab9341e3f1cb4b570bcc68bc82064df160d26c89dba3f3693e356c9a39c86cd3364048d0050d13",
+    "sha512": "f9f73b1ee9ceb3d07813fbc5771fcf286e4fa4662c5bdfa02ba0e25755ec21f4c05c8267d0e0f992bd51e5a825f8d82db1aa140e0ea894a968cac3f6bbd8cdfa",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_5sssic9d",
@@ -482,13 +482,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_GIRIER_B_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_GIRIER_B_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 2050,
     "manufacturerCode": 4417,
-    "sha512": "08508518fd21374d42a0c20fe5f13d67fc1c0f2e05a84da41149118748131e673683a5ffa2b07e4742d3aac3789f7e7e7f91c578409137f05e482c3e0d2356fc",
+    "sha512": "19d6f8fc0ffeb709aea4a600576cdcdc17734260edf733ff5a61f439ccd97e4f25e3ecdcbe5d62dc8e56fa6423df5f3133310d93dff0e2d0c7a43df64b05ffa9",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_5sssic9d",
@@ -496,13 +496,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_GIRIER_TS0002_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_GIRIER_TS0002_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43526,
     "manufacturerCode": 4417,
-    "sha512": "a37ef7a9f47df030add34f91bd32f89280142a8eeecc40ece0c60e7add9fe25acb21bd1323fe8cfca5e6630307079bbe9eeb2b1d1860fe34f6c75cae8afe9957",
+    "sha512": "57fb5a1c2c665942cda1afb0db13df2bbdba83888d48daef71d13c97a714bc7878ed1301ca2db77bc5e7ed3a952be0939098929e78fa61873b1434f237cb5344",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zmy4lslw",
@@ -511,13 +511,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_GIRIER_TS0002_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_GIRIER_TS0002_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "4751517e3553cc9044958467c66fa16ec181a1ade2133fd5ea9ce5a6f0edb823577c87a4b742753498c34e7ef53a8428754cf8e08aa503f05e173a6f06c75d6c",
+    "sha512": "26cb316bd3d207eeba611412b73fd675fa528be1edf6d1f14d46fbded699e7993d5a836ceeb14f289bb1f1579fca68b66a82cda2da3024d85f334dd461e0fb18",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zmy4lslw",
@@ -526,13 +526,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_HOMMYN_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_HOMMYN_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45591,
     "manufacturerCode": 4417,
-    "sha512": "cb47d639d18980a46664b0e7ae158de9eca1b1b78c4d73c92639c5cd012e040f1e4d61f39960c08b8434be53592af9e3831a6e746b182550fe98f2a3792300b7",
+    "sha512": "ac90c8fe293bd338b02ce5825c53443649780ef49ae8970fb5d79383fcbbe019d840da4d9cf5199cff78b5ded203bbb84f72ff33f24c77b534b3c7fc1bdc9719",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_tw4ztbp4",
@@ -540,13 +540,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_HOMMYN_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_HOMMYN_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "c28c88e329850a465b5046c56f0ae6d13ac35890482f47917a8a7ef3e9ec7068b6a854ef537f3dfcd8cdfff369ea4c5a9be28c16c22d9ec8c2f7abf2f8555158",
+    "sha512": "8f46e685fc12ba2d47511fa0db666d35ca8153bfcf6bd554cbbbac0d92a1f15530c0e2c5b942eec3596a59c1935d6875ceca7e1ea592ccb87466642ed3dabb5d",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_tw4ztbp4",
@@ -554,13 +554,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_MOES_TS0003_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_MOES_TS0003_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43538,
     "manufacturerCode": 4417,
-    "sha512": "5ba61c9fba1ff3fdb7edee39dd967e35d486d3bd6354ebd34f1ed84dc781d41c11407c487cee56d6788dc819f60a0a1aeabda99c9c72092ea9cdf6ccc6a08540",
+    "sha512": "0c26073fe290b5fc9ad26b8c6b35662806225b3712263681d60ff07bb6c77cf2a8f0bb2ae9c3ae7c3d60fcebe3eaf66fd4bcabea025d6f17241481693954a01e",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_pfc7i3kt",
@@ -569,13 +569,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_MOES_TS0003_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_MOES_TS0003_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "f9546c1e5fd0a8b8451163869d7c52c3220b18f874e7a7d0bf7e7c9ed4e7469b3cea6edb2abddc23945d14ceb55b869baf76e1e16b8ee49bd2bc41384bd71d33",
+    "sha512": "a9f7db98481b22d394fffe5fd15dc62041fbebdc88fd7fa8ac260ba0046931758297d2f24ddb893c17d8c1673b180583683d5e6a0a7da512d9f4ac66de2e0034",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_pfc7i3kt",
@@ -584,13 +584,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_TUYA_GIRIER_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_TUYA_GIRIER_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43524,
     "manufacturerCode": 4417,
-    "sha512": "a99e20250cf06c86f7024baaaba832eaf98a610fbcbbdb3274482ea660624373ccc8af3caf99223d72daf4ad0677346b56cf5c0e9aac596c104a7565e5646e86",
+    "sha512": "79bbad8b555ae5789e78d8c9291f63f71ba3a8fc3786cb3b238d016aed554bd5243e98218750739bba51150d1b29f42ebafa21722bb13e8fbf81afc2e30d5b3c",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ji4araar",
@@ -599,13 +599,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_TUYA_GIRIER_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_TUYA_GIRIER_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "0f25b60a15a21ea322f98f278c5cf8d233fe8ff8cf465def05cbb388f1c10876c2d1a728bd019b5a09e5bd33a8d2690f3458b83ce1a117ebcf4327364e450420",
+    "sha512": "e41adbfc893f0f61f44880753262f0790a614a1716f48418f94c6989f99667bed0a538c85880cc286eab233d62ab02a392d63f16e2887abd0c6915e438b81f48",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ji4araar",
@@ -614,13 +614,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_TUYA_GIRIER_TS0011_2_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_TUYA_GIRIER_TS0011_2_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45576,
     "manufacturerCode": 4417,
-    "sha512": "3ec51d74dd07f859ec6d13af18a3d2a1f597728a8b72bc2a3bc69b8230e28d6084964f9bdbee69c9224a3ace2f967dc76586d4f947d82a430154d1bfd1d6eff0",
+    "sha512": "2b56a58c95790299d2765c16471bf8d4c6d28c5e37e8370f939d64c4438041dfef8f6e4454b262d666fa49dcdd1e70ce2f7cdcb62b589f0125defe97c8513d79",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ji4araar",
@@ -628,13 +628,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_TUYA_GIRIER_TS0011_2_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_TUYA_GIRIER_TS0011_2_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 515,
     "manufacturerCode": 4417,
-    "sha512": "9d82a372e82c6191813c812c4ffac1d8d9737b5938dba0de4df6b97c4e0616bdf52d837ef0c34cfd718ceec0990bca1f6af271cd9b4d35f0c8dbad029b87d5d1",
+    "sha512": "78e36c5569464e3eaee6f551c101e63a64c76d0883df15d66beb2fd99accb7b7fc522cced5844323837dcd65786345990e8aace369596ea5b3c369c6054f0eec",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ji4araar",
@@ -642,13 +642,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_TUYA_GIRIER_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_TUYA_GIRIER_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43521,
     "manufacturerCode": 4417,
-    "sha512": "a1956ad78a887c764a202c07c3d9c349a824109fd17ed05d6682bfd384236e6dc2d572d08408c0bc156e223a9f82d088d9cacb13cab79952101bc0bba62751ea",
+    "sha512": "3c134562728bb25b012cfbe71a6b2e40be735cdbf77fe99230814b02fc5ff498536c6653ffff35863f95db60f0dd4b09c6f91e96a0be17f643ee1905ccd467eb",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_jl7qyupf",
@@ -658,13 +658,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_TUYA_GIRIER_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_TUYA_GIRIER_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "14aa419ba1b23dbcb0d98e6e0e1ecc8eab6c4933bab55709b9bea719c5afe96781e30b7c900710f5d76e51784adbd5ff85b85059275c0caf3d1129a51a8c2718",
+    "sha512": "ecd23373d6fc2cfe5540e9fbfcc7e5100e0dfcef9fcf0d2b8c7e6cd701a5af6a05e362e93d9cad0adafa587cdb07b77cdbaad58cf8e684b2c264e9eeb5caf224",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_jl7qyupf",
@@ -674,13 +674,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_TUYA_GIRIER_TS0013_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_TUYA_GIRIER_TS0013_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43539,
     "manufacturerCode": 4417,
-    "sha512": "830283602407b5b4d92a1093245efc4c6135dc4ed335e54b191fb54553f9a250563dc82202a76d29f83ff617538c24e66bbce98e9f3a3c79c1ea8ee8eb0d7c98",
+    "sha512": "b7628bcb8e3e458791dbb6e38029c73bac599291d53bc4b0564fab36062e7b58b2bf2b1c886d083e7e740bb3768760ecac7f7069628a68b94723b81a73c485d5",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ypgri8yz",
@@ -690,13 +690,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_TUYA_GIRIER_TS0013_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_TUYA_GIRIER_TS0013_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "f51b9382849eacc8aea71ffd9a9645a513afeaa06fcec7a16b1e2ea016809a398742751ad55a321cc41982419d36359c400da31f29d6aa3fc170c1da96c8a6c6",
+    "sha512": "3e047d27cdaf403219873473beaa256107a3bdeb6b07e338a1db36b6a64e9e21d5637dd493b124e444cb830a493c6a2d9b65ee81bb825717add01a496938b1b7",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ypgri8yz",
@@ -706,13 +706,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_TUYA_NOVATO_QS_S05_TS0001_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_TUYA_NOVATO_QS_S05_TS0001_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45577,
     "manufacturerCode": 4417,
-    "sha512": "ebb120548ea28864364bf602da0a341111f781f6f9274fa8e31375f69d1c8fbfbc6d514c47fd78472e24137b743a33db9fe4c950c19b4399021d084501431e76",
+    "sha512": "eeeeedea1878c2c48044b5c655d6fb229fc9983f8ef4dc2ef0fb19d15713157475cd26b95b4b5bbfd818e4e0559d66cd6d44c7b86316e76aa84381fb97e24b64",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_yl3zuyaw",
@@ -720,13 +720,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_TUYA_NOVATO_QS_S05_TS0001_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_TUYA_NOVATO_QS_S05_TS0001_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "93b936a8fe12b7db66e4ec59693e129fa4889f5d506fded11006c61c33190bb755fe69bb12d0c5b335d940b38b004a0669e212964e337c96286e15d9f1a466ff",
+    "sha512": "568c1c4cbe01537d50d38e2a50ae74b385f924977db3382f5c5316f7435f2f9a979d0e0a80f6dbf19b82ea4f4b34d31f60c199e2c2ea364a4c93407a9a7abb03",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_yl3zuyaw",
@@ -734,13 +734,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_TUYA_NOVATO_QS_S05_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_TUYA_NOVATO_QS_S05_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45578,
     "manufacturerCode": 4417,
-    "sha512": "95eb8d640f94df5e39fcb20ea418ff6290a02291f2dd8f6dadfcc0152fdefbdac95f011b0ed67f04dd133925a4a23970464012d566bc650604a3bebab8a92c54",
+    "sha512": "1f3356ebd15c0223a2701acdcde9057c316f96f6838c8da6ce63b2fa0d3dbf65fa6c12a1b358fd3fd97d99e076c161015242f9279cd2c786e58255d83064bb1d",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qmi1cfuq",
@@ -748,13 +748,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_TUYA_NOVATO_QS_S05_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_TUYA_NOVATO_QS_S05_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "cb8f5044bfe3cea110b4053289f839fed0f819858633ef611020dd500b69012ffa047b5a9c8a23186307d39f15f3fb3480914a34f72c0fe928be0fdc81f09733",
+    "sha512": "0dcb00eeedc529a72092a4dcc06d9f91a754229af5f95ec58b3b669d56c259f171e7af927de7f949917882507a0cbc866a129bd73804d7e444200b257e91c8e1",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qmi1cfuq",
@@ -762,13 +762,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_TUYA_NOVATO_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_TUYA_NOVATO_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45593,
     "manufacturerCode": 4417,
-    "sha512": "51af15e3a74f6c559678c3aa9f6576d16750c5f72cbff9f85e94f3c45c5e8e2e27cc415b6df0a38e992f0ddab016d95168ce0ca3b10ceff4bd604077bc585bdc",
+    "sha512": "35cce5f1775ce1b87349f2620fb2063164d85b0b9bc40b8e0ccff6612edd7daa5cf7beb51deeb86ca3736b72fdcdd8f8b8f2ffb7100d32ae90cb7be99df85e63",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_30jqysvd",
@@ -776,13 +776,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_TUYA_NOVATO_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_TUYA_NOVATO_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45590,
     "manufacturerCode": 4417,
-    "sha512": "36056e7b9708eaf5fd3df6adea95c538ec340ee50089716952082c364bf3e2517743a00441f86f3beabef9c18fb1d069028b91b3b932a4098119a80150b96d0c",
+    "sha512": "8959df4f6f9cbcdbd32e1038d9e348d0e3bd08cbdac816c01a1e890e42634496d139ac9a6077518b52dd81ab2e4a815bab36f0e294db86a001ecd024b63bc529",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_c4muk4ys",
@@ -790,13 +790,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/MODULE_TUYA_NOVATO_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/MODULE_TUYA_NOVATO_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "988fabf2aab93a371dfcea606725de700c637d553a4d88b937258f0510b46129b1bbf91ca083b650f90256925b385caab960a35fd9076f855aec580cc057df92",
+    "sha512": "b896bcd4ae228b7d883d9c54ec0f6424acaf15d832777ae9fa865e449a196cffbce97edf10f650af3aea9b2046bd3a182f5e1c3ce32b39aa7bf1a903a89cf540",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_c4muk4ys",
@@ -804,13 +804,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_HOBEIAN_BUTTON_TS0001_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_HOBEIAN_BUTTON_TS0001_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 47002,
     "manufacturerCode": 4417,
-    "sha512": "eb74114696cac2a177183dcbc237f18e209de4e3ee927c4c076f04a05d85e30c82939b7cc4595b509e6e4ce7b116749fe7729b0ee577e001da49baddd25259da",
+    "sha512": "6bb295f00c1700cd416c2b50fbfdf196498a6b027686c6c9f8a49c03161a19b577d64e69c0bd2c192deb3d296612b9142624eef21a73f739020bc7086021e1b7",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "HOBEIAN",
@@ -818,13 +818,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_HOBEIAN_BUTTON_TS0001_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_HOBEIAN_BUTTON_TS0001_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "7e9bc920d9b3c8648adbab14f7c8de78d1c04c981092aaa53cf7015b8959c0bcf9598356c1b085ff22ddc7a2653a23e337db19293dff4916cb516f82e8eee55e",
+    "sha512": "1a972144945906993d12588da88e22d100c4d6d570955abfe08f7ffd51ad6f541ca515a7181a35349ec2e4f91a78be5157920b6c13609ae87cb96eb0b42b16f9",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "HOBEIAN",
@@ -832,13 +832,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_HOBEIAN_TS0044_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_HOBEIAN_TS0044_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43628,
     "manufacturerCode": 4417,
-    "sha512": "0b86c853c58ef62c915182c9e248123121894bb5790d477460a479e4d5a9b7332f8a65692b2fd023a2adc321d8f2c41ab7e204fcfb67b6409fbde4f614fcd077",
+    "sha512": "0e6dbdca850c3c3663164e02804b30b61c9a43e8a84d9d27d3713ac9c84990115e695257ae4a23906d418d42ed680888ce16f43c0dbd445c590c9d4ab3b2cd60",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_bgtzm4ny",
@@ -846,13 +846,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_HOBEIAN_TS0044_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_HOBEIAN_TS0044_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "c5afa96d155a5f34f66aedf0baeee0a19f87054ac786389add6104d6430bc6788f38bc9be09e0482b5d04b420e431a8f0476967e615083360b24a7dceb596198",
+    "sha512": "1c27aa60f184a0ad6a2b4271ad4f33e181596e55277c237062104083f3956ba7c931b90f784674dd69e6d5f7862a8c076a5f59d655ad44b4d687ffb2974a0a1d",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_bgtzm4ny",
@@ -860,13 +860,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_IHSENO_BUTTON_TS0041_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_IHSENO_BUTTON_TS0041_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 47002,
     "manufacturerCode": 4417,
-    "sha512": "e74d98015a29b52e4f399f745b238d7c05011518ed3f3b6e0d65ec334789729ebce832d219f1660fdcec3d78c79e0982501f6e6fc3ca67e567bd0a1af353009b",
+    "sha512": "55f8c4c713fd3f33cf09dec1450863429f654625674c296a09217feabf683a61716224e6da33680fe709a721a398952a7dd853f0135c773e18224bd951d1f452",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_fa9mlvja",
@@ -874,13 +874,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_IHSENO_BUTTON_TS0041_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_IHSENO_BUTTON_TS0041_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "a99740f0ad92456083eb0d09ac70adcbb82fbb58c24dd7f30e6da10ecdf44ed47ac1d7bd7c96940f7b530186b9e5f442d668df3f3c3539968bad7a08808dc412",
+    "sha512": "83f4e4223dcc43f382295664e0aaee54c5378613a18610fbf9ce3b01f7285fb7230d7aee5d25a64ebcccf96e89488c72b9aa0b1cc3a0c6eba110ec9b58b1d2c2",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_fa9mlvja",
@@ -888,13 +888,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_IHSENO_TS0044_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_IHSENO_TS0044_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43563,
     "manufacturerCode": 4417,
-    "sha512": "7b426805024a187746db139454ab6eb7ec0a15e78edaaa01090424ec1844be8407fae643f125c29f4a0837cea8436a8d4ac117297fae9140006e76159c2bb34d",
+    "sha512": "9567f34522dad1ff2759448959c3223be8e49e73273d5b7634a42a9a724e70e9d698197eabf3f3ed75383d738fda115a6cbdafcfe936be32065058bf6d29b031",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_mh9px7cq",
@@ -902,13 +902,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_IHSENO_TS0044_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_IHSENO_TS0044_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "27683471baa3a8ef28853c46b1e12ccf9500369efcab2e9cc6c2aa1118f8149a03847dac24c3521318137b14c3b3d640567b429c9d92f690b4594ec898f5f40c",
+    "sha512": "8606c890b42e12bbf4599dd542475f10ef5cdd9e9244b7b44b8f724f477ee9c994af4413cde0fbda901d919c637ab7440d269e1655b5277542a8ab6fccf6867c",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_mh9px7cq",
@@ -916,13 +916,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_IHSENO_TS0046_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_IHSENO_TS0046_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43563,
     "manufacturerCode": 4417,
-    "sha512": "d2f03ac606d0544b04e99ed6695445d73e0c1d27ecb1d295d92c74490ab3dda2d5a39c52aa117487697c81d29ccc5c038769cb7c395e38a4b5bdba92ae6443a8",
+    "sha512": "471fc561ae18c4eeae8ed685bb88095aae2380565144b8e1b7e502a84c850f0e8a421f97321ef28570477a5d376a09a5e84da140273230b50797fd7887b32468",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_nrfkrgf4",
@@ -930,13 +930,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_IHSENO_TS0046_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_IHSENO_TS0046_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "3200bb49ff319d8ee81ef4ac65807f90eb9cbcabf930dc937be0d9349addac156296b1a921708e3a047ce31fba8c684251564cc759a5fa8cfc516096e3384052",
+    "sha512": "649dd9676ff79ba7fc179d4f94dccbf7a44bff1b9adacb774949c57c6c9d14565d65343bd2632a0aa3b9bdea349e7dc9c132c31b340f15794dbb8f29f5a6843e",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_nrfkrgf4",
@@ -944,13 +944,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_MOES_SWITCH_TS0044_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_MOES_SWITCH_TS0044_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43572,
     "manufacturerCode": 4417,
-    "sha512": "cfc0a7a916dd39f3f46492ce0bb4cadfc9e077afc426238e5b3be0dd6adfa8bc5254f5f2339b25e34ea78b9ea21cbcde724d20522881b0621e05685e0e3b96f5",
+    "sha512": "f6bc9702083f793278667acbb5a88c8094dfa6f8fe5a536a6ee1856c45b1b595debaa8b75966bb10698bdb777b60024ebff6537887069ad7d7e9170715302b5f",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zgyzgdua",
@@ -958,13 +958,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_MOES_SWITCH_TS0044_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_MOES_SWITCH_TS0044_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "4f6411a776fd992d454782ce327618a8e13f709b056913ae3bc04beb3db5999407752a1c2359a406070136127783f27841ed57ef67fb56f6cfb38318608769bf",
+    "sha512": "507fb775534ceabf4cf81e47a60b1d8c68d82e0975710a16fdffdf4ce1f49cae3da4d4533171990eb78325fe59b0c17cbc518979c4053f6610184a7551817a3a",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zgyzgdua",
@@ -972,13 +972,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_TUYA_BUTTON_TS0041_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_TUYA_BUTTON_TS0041_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45636,
     "manufacturerCode": 4417,
-    "sha512": "a27eebeeb819af9a63c3747c86737fd3e30149d9fbac34c251179ab519b89bba05ad758aa1918e5bfad303146805b545f8fa900155f4c19f35ed9c9ed7b96511",
+    "sha512": "b262520121278ef92af8def2c2e7cade0e84b73e79a57efe12c94b06908cab7c6ae46cdb14ed60489be43136190da18b52d4959b2ec2151f874d9e6abad86d61",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_mrpevh8p",
@@ -986,13 +986,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_TUYA_BUTTON_TS0041_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_TUYA_BUTTON_TS0041_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "06cad00b585f0e97a67680ff34ae7659c0aab25ff61462cab0bf7fd16701fae202c22614dfa913d8c2a993d9216e0feba78ba12f5b90a2daee2ecafe9dd16aaf",
+    "sha512": "d3d62ec37c6f5a024c9a1c3ce6dcf60332cde2e8149e3e42f32ad55133242c23a3cb0ff96c22dc533e42c4eb2dbc68f0d15551abed52930943fffdb1b04b8a78",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_mrpevh8p",
@@ -1000,13 +1000,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_TUYA_BUTTON_TS0041_2_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_TUYA_BUTTON_TS0041_2_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45636,
     "manufacturerCode": 4417,
-    "sha512": "65c953d1b2d9ff03a247a6bfaf3a5bef5d76120d4e3c5cb9c7bafe6163ac5616991d6eb557c07bd67211ddabf1100c991f2e05673c838afa5d009f701dc7fa7b",
+    "sha512": "5fb8bf77dcd5bc26d9bf87ad5596d351f92adede50d2aabf9b410607240e400daa284084945351e92df83c24d337e263d00d53c8470bc178da9a193f8048df2a",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_yj6k7vfo",
@@ -1014,13 +1014,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_TUYA_BUTTON_TS0041_2_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_TUYA_BUTTON_TS0041_2_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "a972a5ea108c5e725b3ac19710ac4d92fbb1e80e7956357c332858c21477b72a3d43314f6a326502babc1879b56f4071159dc40c61ce19e5c46bb0926d39fc1e",
+    "sha512": "4abc86b22dc11b0f750acf631081d639faef1c8fe3ea49e48f0743ce19a0f9e53294f102974b7b57803115866aa86122cac5e3505a29ec1921280c36f7464097",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_yj6k7vfo",
@@ -1028,13 +1028,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_TUYA_SWITCH_TS0041_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_TUYA_SWITCH_TS0041_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45636,
     "manufacturerCode": 4417,
-    "sha512": "bdeadb0b5cffd155b518165a19e7186ae2aad5d87649a166a48203d3076092a6633a60b4850fd08d13ac6e2c097eea147ee2cb54c1a46766c1ef9d2c3dc5f9e9",
+    "sha512": "1b0493f7f3824436d71f0058f2a95225858dcfd709aa15e0364fa98b670586f45ff0b86bf580aa72b76e4b43dd65972af8cafeae9295c3869be6b9fd46c76338",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_itb0omhv",
@@ -1042,13 +1042,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_TUYA_SWITCH_TS0041_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_TUYA_SWITCH_TS0041_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "da73eab64f6dce8335ddb1d46bd8d710f07ef3f0f022305960d7ea6956500eca52a7dc3826e220fbdc643342aeb9d55fc48ef8e5e69d77ea0d8d226e5e71e9b2",
+    "sha512": "5220405ca76c21d4e22dede23dcc9bf6410be53e6b272ad09aa2ccb870aeed285a11594e74065936a808c96d8e1289ebe6e10e69a857ae2822ca19e99a3d570d",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_itb0omhv",
@@ -1056,13 +1056,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_TUYA_SWITCH_TS0042_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_TUYA_SWITCH_TS0042_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45637,
     "manufacturerCode": 4417,
-    "sha512": "b0f86e82ff4bc5c96be2e2861e0d377a17f749318fe628c9d0786bcf35be47a15e26f9795349a28956f9b48c7c652935f674f0e55101044f7dde84d7476d723b",
+    "sha512": "efb9ef567ace692b7539a5dcdd1e73d6192c61cd85e119466f6ac89aa64da09334ca537abee8f0482c3fe42d32fe89eaafa9a0736d3cbe5ac0ecf7fefea07903",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_tzvbimpq",
@@ -1070,13 +1070,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_TUYA_SWITCH_TS0042_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_TUYA_SWITCH_TS0042_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "83b32e8d9a17dc99289bea83f45fff2a8fca9790f56f894cfe79561624a30203d40b454d67909e39f8cb72c010597f5a78c954ca5b48d5d63e8e61814b025f82",
+    "sha512": "e239c96ab11985640b1fe9cfd348566ab7c8744c86be402b0834f39aabbc384eb7fc7d9ecbb285956652f77d0fade3e8e18e39207b1712bae5108bf7ad0f7895",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_tzvbimpq",
@@ -1084,13 +1084,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_TUYA_SWITCH_TS0043_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_TUYA_SWITCH_TS0043_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45637,
     "manufacturerCode": 4417,
-    "sha512": "ddea60389bf7281305c61fda3d1c6e3b512fa0f169e4ea0041ffefb7c96d232d6632c70be026c62cf509ff04a85629d5a2aa9f002869e13b3d93a1b32b27fe55",
+    "sha512": "5d6e727f699ffe2c6fdd964d472db2fa206132ecedb1fe9877048011fe273fb241d57fa27532bc20c6a76e9dbc7fff97625ff5c3476331a16987122898aa1164",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_pkeqinnt",
@@ -1098,13 +1098,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_TUYA_SWITCH_TS0043_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_TUYA_SWITCH_TS0043_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "9c924dbe7014df000b35683db4c086bae823c83188b087b8e26f05e3aa7ce5b06101551fe30074f70d3ea2606d7d741f6f23b5155b4e4f52526cebcf143f2186",
+    "sha512": "4a643205fe28cbd69d27afe276a03c41024e131fda65f5a55e47db98c071589b9046c982b448307d98bf9fe1231393b908a3521908f9c2d235526ce965b14861",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_pkeqinnt",
@@ -1112,13 +1112,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_TUYA_SWITCH_TS0043_1_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_TUYA_SWITCH_TS0043_1_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45637,
     "manufacturerCode": 4417,
-    "sha512": "d1ebb7ea8b0de537d2b1b96ca4f1fb483d51c357d3ea2858cab7a2c4c5182bd81ded8cd47754ace01a3daa1b1a973374b203010174a6bd7c55f838c93565b5fe",
+    "sha512": "28390e2adf44a5e6feaca7bab8fcf792f96115be92e0db1f36fd24b75b26d8158d69250f0bb029adc35a873b4c9791ddf9de3ffe11f7f70de2c769e14f796415",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_sj7jbgks",
@@ -1126,13 +1126,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_TUYA_SWITCH_TS0043_1_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_TUYA_SWITCH_TS0043_1_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "c538b04d229936f20102df4e176149708176b6c2d86b7b90804e4995541c0c82d0df0e8da93af04a1643325b0ca8b360ac3064f035ace323cbf13e980b399086",
+    "sha512": "5527e8a3d2f393dc9a8d81a25ea716e8b8f361f93565b216ce7bf7879b4f2ef6ad17fdb59296c4c69880360c43d499db950f9acab866ef889991596db50309d6",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_sj7jbgks",
@@ -1140,26 +1140,26 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_TUYA_TLSR82XX_2GANG_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_TUYA_TLSR82XX_2GANG_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45632,
     "manufacturerCode": 4417,
-    "sha512": "8f3d6891b2156c59fae4c7ef95b67e99ed68b2c62f4a53001962da015b25aee17f4327dc7cabb20fd09004e5c6d4f70f15e28103ea44ccdf9d3d1d7155b3dce2",
+    "sha512": "e41651a694dd445e8a358e77ad33acdbd309d3e2d270823f853434f6eab95d2bb439b8e58d860f5f32284991ce228563c2acac0d0d299d8e654c56507ec497dd",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "TELINK"
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/REMOTE_TUYA_TS004F_2_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/REMOTE_TUYA_TS004F_2_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 47002,
     "manufacturerCode": 4417,
-    "sha512": "9c77c1b86fcbee1aa3228f6227d7215af9312a9e9f0d4c191ad1ca1bac6fac8e80288c32a78ee418274936124800cdab782d3b6b109160294bd83606c5092a56",
+    "sha512": "e262ff61b393565130373ebe734ae362ab11b3e1db27df7eeab605e3a8c2e549062004f18c66e0550235de1ba23259684869c3020daed3bc625a8acb85da65c9",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ja5osu5g",
@@ -1167,13 +1167,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SENSOR_MOES_CONTACT_TS0203_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SENSOR_MOES_CONTACT_TS0203_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 47120,
     "manufacturerCode": 4417,
-    "sha512": "86070ee07ff07f8546b1ef2018a6514715450a61dbc75560da42fea754c5d76dc7141972da397f1933a832eab159e228b90c376c458416d296c37b97a1ce7d40",
+    "sha512": "67643a133c9ca3498753aa81071a067576f86d24db14471a2e25afdefec38dab8381d63dd11658cde9de5d61c4ec880e4f8d4c9c4e71b4277d24ffbca430aecf",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_8yhypbo7",
@@ -1181,13 +1181,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43585,
     "manufacturerCode": 4417,
-    "sha512": "1ca77449b08785f66fb8080afd0d884ab299bf35af02a8ec2c1556735a05bd91189ffdd4a9a8dced97aecbd6be8ee5b90d452a952a89ee689d1509ac5fa14339",
+    "sha512": "70bb196ddb38b6f1f3b41ff0fa2450d745e673a23456f0d407ffbab0b56ebe01d53fae327280df365e33e06153d48aa1fac95369da4b277219001289c35c6223",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_aetquff4",
@@ -1195,13 +1195,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "c85abfe90c1f48a794b63c8983512e1d1898cb72109f11c05fa951a6725eed94fcbcad582796226a5cd03ea159779184ffb09c7cc4fdc3ad1630789044979a9e",
+    "sha512": "09a7df81c0576d05005052465ed5064ca5e2dbb93d9991e4e6ade801ce09eb7c561c3c2c620ee8346e4ac7db1f7fe3f6c6aac1d30c1a3485e74578cbc683a9d6",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_aetquff4",
@@ -1209,13 +1209,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43544,
     "manufacturerCode": 4417,
-    "sha512": "51aa9bebbfbf5d464af888f844ad43a79597f168e29d31161feead04bb2ace1828ec21c90a23f6f8bcf966be0b985ece9cd9f2f9ed8c277e7829dc5776a0d18e",
+    "sha512": "d6e4dbc90df76ea5495b654a834469e64d1f4702c3814f267936839c59391a1d5bd51fc5961ea6587b74e74a3f3ecaab6db4ee6d6af786296a0cfe482dd63e80",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_xk5udnd6",
@@ -1224,13 +1224,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "e9c10dec1d8a5429e4268636de3d8cc3b8f669a399552f76cd1b3d08e557a39bfe96efd245167fd314e883d793d542e40beac7df5956b3f13967b3254e272134",
+    "sha512": "c522ff02c30f574614991ac07e0cd1f4e1904bc39afa499923ea465f9968400541bd043c026cf80d51b6be56168998d42c1de2e20f239709d4dc4ae46208a7e2",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_xk5udnd6",
@@ -1239,13 +1239,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0013_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0013_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43580,
     "manufacturerCode": 4417,
-    "sha512": "8bc8fe7feabc6c952da919174dcd9709a89d11d11e142d75af137dae332f084822e0bcc22c299d1df47224e6f4c8084c27ae3802206ecf3c5a57c71cefa5f5ee",
+    "sha512": "a594c1d2831f92a573298193599564ea0b19c790404d01a61901ab94b82732b2c23115f36525084a3718ba1d09090d0d782af8b3b679702604d1091f34780e88",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_kfwhmnvc",
@@ -1253,13 +1253,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0013_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0013_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "4c45df8f2655d6d4e6872b5040afbb42bcca21486f0b49ba97b6da126e925efd21bd0baeba0055e139f368075768fa55d5728eea42e6cd36ff1dc095a87e9c4e",
+    "sha512": "1d39ee20d0ec0be309018ff49d03c9989851f18c63bb8e6db33fdba5dc0f3d6bdfafa96fd5927822146d215edac00ada8521ee60942b23f5904d7d4a16378a19",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_kfwhmnvc",
@@ -1267,13 +1267,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TOUCH_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TOUCH_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43564,
     "manufacturerCode": 4417,
-    "sha512": "cc1e330eed816f9a8d120047dbd0dc99f4abb10d7d5ebb8efc7b613583d2716a8765b51fa31b87efd327242baf75f996e0e1f507a40c703a435c6eda751e6dd9",
+    "sha512": "e27e8dc1d363cdc150159515180ad97a5b540e5f20d98c55a26451d762ea6597b35d726d9f58e1612a5fccc426675f00fc06be3cdaaacf7fba0e6bbf92e702fe",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_hafsqare",
@@ -1281,13 +1281,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TOUCH_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TOUCH_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "6ea0ca8c7d7531b9eccb36ad13f1ddf800ec0d3a46bdb820515e988cabf6766e6980bbb79ded639d2d7382e31b7d749d28bda9cc2cd0976dfd310bb6ef0424d2",
+    "sha512": "a70bb3e41513dd3650cf40d2b66bfc0b11edaf8b2475b550128021cf562593edd5052387262096515bdaa1a0b06960850e9c3d9d2f664531361dc7766c238aa7",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_hafsqare",
@@ -1295,13 +1295,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TOUCH_TS0012_1_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TOUCH_TS0012_1_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43534,
     "manufacturerCode": 4417,
-    "sha512": "a037bfa5153bf20f9221ac648b6bb72ccd6391eadb7427a6d83113f0727c7d703435faf42ddb98d3316dd0ef13e400ff11db2cd7a50ced6c1bcf610c0a9db0a0",
+    "sha512": "2da545fc8617b2932f615830fabd92464eedc1f6bd5f8e2ccb4be7a34524a17193813439fa73411ad92ca57f3868df0e6dbdeb8972678ac1777d9a7ea5e38288",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_f2slq5pj",
@@ -1310,13 +1310,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TOUCH_TS0012_1_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TOUCH_TS0012_1_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "2d22afcae398c6e3661d6c601dd0acdc8f69dbec3a2dc70b076eb74b32ca8f86bbfaa1928c571f701af7d47a10e6827594ac2632c1f2406b2fd1a46c504bb753",
+    "sha512": "6a4c662536f627a289c0e91ac9a96c912c51945e7f3dc25e12bc7175676fe737d9610f59d681a9b45e1f335e6bd5e9ec7150f6e3749b9db4e7dc623a9c9d1401",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_f2slq5pj",
@@ -1325,13 +1325,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TOUCH_TS0012_2_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TOUCH_TS0012_2_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43569,
     "manufacturerCode": 4417,
-    "sha512": "154f0d80dec563db5967f318c004a2bc31e1e84b7e8695ac6451aab7a5a11fa6df7f78a5f55942b3cecb0973f3f6cdabb1bbc33c56937b67e7a50cfe2b8f137b",
+    "sha512": "db8d723b2f211a557d34cedd241e8d6aa3beb4d4e5f4a847e85da5fd5b279226ab2a4bac95b7445ff3f2a11b974d16ab1f60d805ed0cd7200ab026d77dba7434",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_e98krvvk",
@@ -1339,13 +1339,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TOUCH_TS0012_2_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TOUCH_TS0012_2_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "896c1a3114887b3631114a1261a5055c32941b56a33cbb3fd49643ad4c9237f8e7f379dfd3c8885c127c49711d700da44eacf1112e5ec574f8f409a07663570a",
+    "sha512": "bdb5de7d32c9d72ea255016028ce45dc2d811bcf03989149d7da774b33fabe3509edff5a84eac116432c0515ca5eb9c80fe2b5bd0b6df6dca55e34221af726ed",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_e98krvvk",
@@ -1353,13 +1353,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TOUCH_TS0013_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TOUCH_TS0013_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43570,
     "manufacturerCode": 4417,
-    "sha512": "8cd00f56d938939cd0ac2bf34a0d4f1bb5f0e86d1e99ac5c25dfc3b5479110af1f41df0de4e78e6cc310c08f66ba6a3e8b8c808907ee703e6ec716dd94d4b45d",
+    "sha512": "d17610994a7704d7bfd407001f993e54b4246a0611468e62cddf83032b698d12fd1e11c831a69b44ca817e3729ff162b3aef892a0f3ad4ef0b396dd3f59aefcb",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_5e5ptb24",
@@ -1367,13 +1367,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TOUCH_TS0013_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TOUCH_TS0013_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "351594141948c7c6de5feaab29d49245642a1e30118e8b09bda523ee1ae735a61c0b0a0901c6062df5fa298d27c40c3c4f81c026b4fc774679cba490c22b4eb1",
+    "sha512": "8cae09aedc737b93d2a40f5d310917121c3752648dacadc3043a7c05fadea3847e9762ea6a0cc441c9708a976f9029a55e12a85b28b2f46e0cb9d4f7d1ae22fd",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_5e5ptb24",
@@ -1381,13 +1381,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TS0726_1GANG_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TS0726_1GANG_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45580,
     "manufacturerCode": 4417,
-    "sha512": "59bb25888d3d6a8e8448549e5cf310a21953d78733975d716c51ce5f058c08cb0b025a6747a8a850da6bdf1f77cb9b3c2c389682dd779953b0671f2b61e37bcc",
+    "sha512": "0187d8cfe13ed0095ee5263999d0a4e21daef76ca8a9c59da2aa5eacac716d4b697ebc0c8c617a342b4f08ffd504d0dd1c2537b2fac6f0a43a9abf8c682e6c9d",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3002_jn2x20tg",
@@ -1395,13 +1395,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TS0726_1GANG_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TS0726_1GANG_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "8bc269d3f03ae079d78f7ce8884a67d42ed3b0cb75a70633cb7fb8c9b18be47e54af6f9a49b2cb92b7fb822c899886d8113b74884fa84ff89d4ab2eb0f809dcd",
+    "sha512": "fe61a86fcf4076197b821d7b4f5167674d1f24de4a266a8f7999051d27ea9b8605d42e98dbf0d23ad3e3fbb2382dd1221925e51145f9a71cbb03e2b8ccff2bb1",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3002_jn2x20tg",
@@ -1409,13 +1409,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TS0726_2GANG_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TS0726_2GANG_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43562,
     "manufacturerCode": 4417,
-    "sha512": "49554fe2d96282b1aa892d19de798ddbe9c312439f7669cb8ee171fdf07b346c7abef8aed09ef6336e449bef16b21eca57c069d346a85821585b1d1f304ee427",
+    "sha512": "ab07b0b14bc5a8eaf3cf62882d224c995f702ac45750cc28aee149c1920ce797ac762f5a633c8162d29baa142f8b92bd1b5695d6b53299018f25291fba5a7ea2",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3002_zjuvw9zf",
@@ -1423,13 +1423,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TS0726_2GANG_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TS0726_2GANG_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "5a7f6ee788af99e0be49e28a25caed9621dc87df19ca34adfa715382d14367f1f20431271dcb73e7a73d49fcda2139e7f1a10015ab1d0d42339ca723ab9633b8",
+    "sha512": "ffac577f7c0e67c0b558a1e9ce2cdcee3add9afdba5233f2133cb5c5fdf95976913b22846a55e610d63cbb3fd10d71abb78e0ee7d4094cc3845fa183af4825a0",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3002_zjuvw9zf",
@@ -1437,13 +1437,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TS0726_L_1GANG_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TS0726_L_1GANG_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43632,
     "manufacturerCode": 4417,
-    "sha512": "42b24b61dc43141e88a0008829e1b956b3c5647aed9533f203497971168f7312be0aed2f67a21a11c13b2b27fabdd6f1a85d578c51841a0684261a465e96c0a6",
+    "sha512": "ae8610d44a2039b456cdc6a8a122e8a201bb8ecf4bb40d8c008910e075fb1322d73127e7eeecd9b0b2868b5ccc25f8690abce68fb22e46f141e6c707a582e825",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3002_xkxgfxsg",
@@ -1451,13 +1451,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TS0726_L_1GANG_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TS0726_L_1GANG_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "ad63593671ed66bb3f2a6e32374f4899284873144f70d4aa0f6ed7ee7c59d62d5d59f42a2baa5c470cda10b6b597164444bf76730bf7f67388ad950f98594f71",
+    "sha512": "2b838f4605668c853b3f0d62580aef853de43db1509612806b2a4e52e6ed7691881cae413a52e4392b65f78079188adacf1a13e26009a0e4569c6f3f7877ede0",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3002_xkxgfxsg",
@@ -1465,13 +1465,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TS0726_L_2GANG_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TS0726_L_2GANG_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43633,
     "manufacturerCode": 4417,
-    "sha512": "79b87f9c08d4a9401157c02624d7c1f73dabf237679f7124ae54f32237edf487ddc3ae2c650acf47198dccce5fbc325234bcf680cc7b378f31d3f7c037e8e3e7",
+    "sha512": "836d7e82ff0781d5fe19c3bd60a9f723e0d6e408f8a7a152b3f4fc79dea6120d8b1ea7dbcc0fd87f954f011b8e84e5d32ac63eca1bc865d4e32b3d3ea3c3ce12",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3002_tlsvxhxc",
@@ -1479,13 +1479,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TS0726_L_2GANG_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TS0726_L_2GANG_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "38adb31ff06378dca430b1462bfbb6c0eee168b7c940a54a1298fac3bfb6cc1fc6a0ed0adf9a3a9bf0b72b80734a4afb5e46a5b02ab685fd4958780fd6d0e6fa",
+    "sha512": "e8344ebccc11d9741bd347f13c03882cebd73dcaaac2923f4c6b904dee6af633cb2b0339b7e07127919ced5640ffa352d7f021ff5529f40c0ae8e2842304398d",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3002_tlsvxhxc",
@@ -1493,13 +1493,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TS0726_L_3GANG_2_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TS0726_L_3GANG_2_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 47007,
     "manufacturerCode": 4417,
-    "sha512": "a6bc7468ddda4b72c71ec6c6898c6a50fc20193972e0dbb2d844b36e3e8dde2901b734d27b17d93c5cd11382fd83ed446957cf4c83cf6debfda5b3bc6f909689",
+    "sha512": "d13436e627306833c777b7c92fff9b7eaaf640ed778faa0a2b94bc59dbdec1c248d549e0428ab92f2eec524327a6a22b67b78dbec7b1fd7601b056f31d0b6c27",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_r2fgo9ks",
@@ -1507,13 +1507,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_BSEED_TS0726_L_3GANG_2_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_BSEED_TS0726_L_3GANG_2_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "ea956b4496473b75aae3cd12440d781b194016e05b3b001cb1d7af24fa5f54326ed3492a9095f60c13224007330859b27de9cb9fa0a8ff1084f368dd6a68b30d",
+    "sha512": "172d91c3fd6d52bb0bba3ec8dff31d124fcd8e4cd2320509c8b7bc58291dfc2f4817fd1aee00f0835e7f458f55164d76f066f1a5327dfda15eaa4be86cf68e9c",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_r2fgo9ks",
@@ -1521,13 +1521,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_HOBEIAN_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_HOBEIAN_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43622,
     "manufacturerCode": 4417,
-    "sha512": "38fe55b70290dbf1d633a03afe062d88d0aa6f7322761d6946f3ad22a5106cc06c20aafca13e94669a95119e04399379e03d29e5ce5374e2c2ce2b707d53e01a",
+    "sha512": "05fa832b24af6b70ffa4db0e072647dbd1d4bb56827b291a31f5a2572e61198617b6751bffa356d0c4aa9b5ad10f8b75cb4661a540df048b5dba348bd43d5cce",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "HOBEIAN",
@@ -1535,13 +1535,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_IHSENO_TS0001_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_IHSENO_TS0001_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43557,
     "manufacturerCode": 4417,
-    "sha512": "962337de663d0a3bedf6514e718d4ed39b89908e6b641db0a1af499a3cd81ec697dd0ba3aa3c35b62c75049b036a5319331664babb0abfbf72d2d8effc542f24",
+    "sha512": "ff71e07a06a74e4601d9e7b47541ca738483a8fb6b30afda4d4e67261be5ba84507cff8f8826ec9684b352cacfb99278d165df02c2c70c1bdd9c8603116f7586",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qq9ahj6z",
@@ -1549,13 +1549,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_IHSENO_TS0001_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_IHSENO_TS0001_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "faede51c9a71061f747b4a7ab304f900eb11df00357661101ca7047db7710e022a80a32c912deda3f090ad04d0b94233badbad67339d62b71146c24298be31fc",
+    "sha512": "dbf59ae6e16ca297421c70136589267b21f42a2c6bd2c6db9a9072ce3afccfa0a8a72ec737d4902d13e8fac4136e6580d14208a59650edbbd437b77a76f2e435",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qq9ahj6z",
@@ -1563,13 +1563,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_IHSENO_TS0002_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_IHSENO_TS0002_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43558,
     "manufacturerCode": 4417,
-    "sha512": "b694a2c03dc3ba170d2a2f532626f803a1023fd3a3fc8e81da126989f69658bd6c583fd5f931f08f5a8f2274a3a9ac7de3fb260d70bac51b1c7c00bbd99a9b41",
+    "sha512": "afa3a1b93a6d1af707a26eee19a76549992e6903fb9f0e127e00cfc3cf9c9249fc5ec7e5b6243fed1138d1681e59e55a471cc7d15753ef8c67d09e2cb9373ff1",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zxrfobzw",
@@ -1577,13 +1577,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_IHSENO_TS0002_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_IHSENO_TS0002_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "bea86dc4f36ebeb130cd78051ffbcb92db0b5275822cd01cbab7d6109611fc497ac387c8b617bc238243763636044b1105105d1d4ff70507bb696220e26df4c3",
+    "sha512": "14512fd962903eb0fc9f68daf00e9b3cd8bb883369010eb73c210f00804d5867d1b44b5e6e98341034f9b8a4fd9d6d6be77a6858697b92446a8ae5c29584d664",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zxrfobzw",
@@ -1591,13 +1591,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_IHSENO_TS0003_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_IHSENO_TS0003_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 45640,
     "manufacturerCode": 4417,
-    "sha512": "4f1819099279de2324518924a58c7471c15d85414c8eef0918496999d2f6e1721730793467668d5a30a803d9088bdb8b69438cc4d566d8321549f2a03da841aa",
+    "sha512": "4f67f3986b37782efd21a177ce4841ec86916809c41422b6ce375a5a3f9c7a1cb0e1f55e83f13a3fa04e1ded79e84f3308d7e8126b100754b4da5f74d31a29a3",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ju82pu2b",
@@ -1605,13 +1605,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_IHSENO_TS0003_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_IHSENO_TS0003_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "9c366f83197c4a55d41459844e8888ea3a5fb4e7538c18d523e92ea7e297335b630679f83db54bfeb6efd9b99d430a9de6268b6602671125c0f5132e71f67bd3",
+    "sha512": "9bfd1f11f07a22d68712dfb9e1226dfce4db01677ac101014ae5ec7b7cc7e5f3a3981d1bd06e53432beb52061865acd92266f310b06184d65293cfb5bf34952d",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ju82pu2b",
@@ -1619,13 +1619,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_LERLINK_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_LERLINK_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43510,
     "manufacturerCode": 4417,
-    "sha512": "8f154f311a60c3f7bdd9be385c72ae2125f8ee7150ed0b99e5f24b9edede6b90db5d727388fdafa266beae9b2f3b675b571340aa61ad9dbc7ed22f409083ff6c",
+    "sha512": "034ac3e92cf2e5cc0cd834ca12a03af57a2d8e0c82da3225079a6ea814d8d905b9c08872894462e575c38165505a8f71670d69932ba3513ce51d5b5690abd30b",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_dlp6yvs8",
@@ -1633,13 +1633,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_LERLINK_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_LERLINK_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "faeeb42bb1de7623afbd07ba5bd2a863c59b7cf0e52a6b771a7eb34f908ef688849c0d3f1316182bc7158f37f92df26801e5bb3a0b0d3de41b9ad39d5fddc0f9",
+    "sha512": "c0f4425d102b07f96f6e0c8a1ec26532560f15c7aa3aa18fa6959f69a01ace802f2d674c02884662ac519b2adfa218daf78b4a24fb5f3308a8cad14ec3898480",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_dlp6yvs8",
@@ -1647,13 +1647,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_LERLINK_TS0013_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_LERLINK_TS0013_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43533,
     "manufacturerCode": 4417,
-    "sha512": "bc87dc4f7fc626437083f5f39cdfb3657cac4a4679e6963050515703ac0473ccf4a01ca213865a60fbb01174209a7e1b8ad17df9372aa2f2d4e9f2d7c425af25",
+    "sha512": "618780180d7d06611a2cbb4f183ddf8e850d0b147bd4db61a73fbb47fb62dd0406028e04b48562115a13670e0530f7b6dd75fc750479619c19f7ba12b29afe8c",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qp7x8u3a",
@@ -1661,13 +1661,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_LERLINK_TS0013_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_LERLINK_TS0013_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "73fbf2052e9d8d4e8e6f6a9f9bb2b95ea0360a758cd484884e31b2b82e80b081aa81b5269683842b88b0e30e94312e1f743bd532a81cb4c7387cddba99c2db26",
+    "sha512": "da6277d6f5034fe7e1860cdccc03bbaae2e86a52697f38e4bb268575ab95e2864f74b0124b41b147ed27a49c1aba265b668a4987d4a12b3e6cdc1da927829250",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qp7x8u3a",
@@ -1675,13 +1675,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_MANHOT_A_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_MANHOT_A_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43599,
     "manufacturerCode": 4417,
-    "sha512": "bffc6f74168c8342fe95a931e5ed378cd6ea2a1c2527565730ad800b3aef55f95dea3ed9032cf2831d7b24ee2e38b72c2fac4715ab31f2e7f2388ee6427e63f2",
+    "sha512": "7ba4c9f9756b207db86308e336a30d609eae7287f05caeaedf6f8110fa1b4e00b26024e118a043604a991f8ada438626e3b18483fc46ccee5890236e65f83593",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_kea5qgnd",
@@ -1689,13 +1689,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_MANHOT_A_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_MANHOT_A_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "f3642f7be76ca4cc4abbc013684dccbb77f2c22a229de29de3eaa590e2115ba3f8f7d40ceb197e3751b977a451f699544091bb4b616a7c31a9a6f30a0a35f91b",
+    "sha512": "c1bade60970e3fbfb5e0173c1a4460c0c1874ab22f631f342cb7827fb539e95cde48c0960da0943f26b7d1b13b0a350a00724400a0ad306fefe1aeb926557d6e",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_kea5qgnd",
@@ -1703,13 +1703,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_MANHOT_A_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_MANHOT_A_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43600,
     "manufacturerCode": 4417,
-    "sha512": "9bd5cff08904bd3f19efb35e341c46ccdd6f1227dc25c9be04b20b85e9afbbb3346d1083dd0cac86ce6e01e1734fa49e29cd2b60dc570e141db9de9aba92f0ce",
+    "sha512": "c40d9f7ab6d9e661ceb45e071fd118fa6697ec3f8c14e6c3346db11d1a7d90e1cf8aa74e10a4a381cc883b25bdf0c3fd68594b563b865a0eebf1f766d4020a71",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_toaaawnr",
@@ -1717,13 +1717,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_MANHOT_A_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_MANHOT_A_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "22ccf856c2153e15524f0c309f8d3a910027e1af35ed7d879e56b2f36e33e2b8513353c90c001140e08f14d6ad01280f555bc7ae0ab62ea274fa20201a19f840",
+    "sha512": "5ee9e7285cfa00d01510b68a2b6cdc4ca26e72cc108fde96acb19359348165f9cb2f0a15376f6ff933d8280cf5640571582754d7587df1da8111bf5d6354312d",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_toaaawnr",
@@ -1731,13 +1731,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_MANHOT_A_TS0013_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_MANHOT_A_TS0013_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43550,
     "manufacturerCode": 4417,
-    "sha512": "48ef6ca5347fb22beb279c81d630f528cf6f1725ef304f0fa67dd01fdc10f27fcd9c6f3eda6ef2a0e427a6318b3c1702abe1990e83a766d4d3aabc430e1b6a41",
+    "sha512": "9fe02b619ed0695a5fc4979efc0d11f40015af97ea5417940ea3bc7d06a307a76b2ce3fc51e4543d47ef772b9553b9f0f97521df647c72ccf0e7a164fcc26397",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_tqwydnqn",
@@ -1745,13 +1745,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_MANHOT_A_TS0013_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_MANHOT_A_TS0013_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "abb995857ef4b67563515b55d2b5081bf0fd2870ca021d9f5b53d9d6fad79797969a85fdbb78ae20f7dfc35e8decfc813582b4b934b20606d5dc4a13cbf7d346",
+    "sha512": "c774d052b44f9e9d55abfa83e9d8bd0be93038f2e28381933b595d2b6fde7044c220446269c10967a12dd2db0027204e0b3fd6e0c103da4ca4bf35d138b1ce71",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_tqwydnqn",
@@ -1759,13 +1759,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_MOES_ALL_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_MOES_ALL_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43532,
     "manufacturerCode": 4417,
-    "sha512": "8864aa1b03054e712ffd4e5f7b81e2e6a450f18e11e8a5b59d7c10182ec4aacb959fabc51789002f53fedf67ce1e289c1cda4c539015efdee1d881f4ed7979fe",
+    "sha512": "0253b90b7c700bdb4a879d9dac973d8abbb9458865aadb2420cedb2137e5741583ff6d0652c0e30fbff3e5fcfc81016121d7252a3fa05c25945716d1859bb2b1",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_hhiodade",
@@ -1774,13 +1774,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174562,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_MOES_ALL_TS0011_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174738,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_MOES_ALL_TS0011_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "a48c95e920e35d7cd2a6029a1b8ef12bf0df668631a6645ea63fcaf01bc6aa7638254bd38a987d1a9342851fd68db4b185f1d515fbd922ae118f8aff56e6bf38",
+    "sha512": "279849f3a2c7b0255b376120592f63beb27b9222bc40ef62d2925a225ca16c8f015d9cd80d854e17016d1e0ae46ece30b608cb82dd04b6d46659b11c0a38d78e",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_hhiodade",
@@ -1789,13 +1789,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_MOES_ALL_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_MOES_ALL_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43510,
     "manufacturerCode": 4417,
-    "sha512": "c468eda667007a6613a266c12fe65937bd1a14993556187f7d2c5784d6568a59a375222cb80eef8d44d63a09cf44732b228b65bd733ef50494e031dc2af71aa2",
+    "sha512": "c0f937eaee895fd50dffc24110de40c7db9df1378e1885a95a07554c0b2446283f1be195259528984ef915e5aaa8f0ab9f51db1b159ba3f1bec8423659cbf329",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_18ejxno0",
@@ -1804,13 +1804,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_MOES_ALL_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_MOES_ALL_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "e625706e2b9317a7cd33a42d4c77b87200c3cac15198105dc1d8a63e09c7c93b59e6e8c03dfbfd45a570c70f5d2f1d84f3291ff75ab148b54d383a75564be4a9",
+    "sha512": "21fc842c50765928035a258b3da2fb4f9048bfd5bf9ed97c763fa167571aaf4596bdffb15709d93234fed0293094a734ceea0b9522f5392e66c88a5e126ce0d1",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_18ejxno0",
@@ -1819,13 +1819,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_MOES_ALL_TS0013_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_MOES_ALL_TS0013_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43533,
     "manufacturerCode": 4417,
-    "sha512": "ef7ce942f551f00b0c59882d1e61b7b6d81c8b291792e83646c6a0c9498bb16cb41565ec967f42f15090ff2de182828412c0b53a095142ee8f32d030423167e9",
+    "sha512": "e54604d7f85a5433bbf2694c358e03dec44f29f2b2c6462a6ee0bf46e8256b7993924bd8e5cb55d56935a919448c8604809d7521fb4ac01305d1b41bef50f64e",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qewo8dlz",
@@ -1834,13 +1834,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174594,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_MOES_ALL_TS0013_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174770,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_MOES_ALL_TS0013_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "90cd8a37674a0d5bd37c80c44a0be531575b25be2f4aa1c0246184acf5924756f167828b38f8f20942f34a1c78b9ee499a8eae818e4aa355dc89fe39f930cb63",
+    "sha512": "f628170f5d694923fb67108d98ef865c2d8c01959ffcd84aa74919fcc1a5bd278c8b440b594a8c635e8f8093b00db608da7bd5d7368263d005eee16513ca31ca",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qewo8dlz",
@@ -1849,13 +1849,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc.zigbee",
-    "fileVersion": 318779392,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_ZEMISMART_1_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a.zigbee",
+    "fileVersion": 318844928,
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_ZEMISMART_1_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a.zigbee",
     "imageType": 43536,
     "manufacturerCode": 4417,
-    "sha512": "b95b5379bd017462a1c06e092803a18baecaea035c980c21d9bdb6192300b0a4ea3d5fbae3133f10ef5ef5f06cf34471a241d90bedb4edaee527e9382186a611",
+    "sha512": "40c13a4509c95c3e694127d30266a84bcc9c2a58109a89d541907d6ef729d0bb1b358a894df23f636ea1961826153232a9cdce00ac211bbf870adb865d95bc33",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zmlunnhy",
@@ -1864,13 +1864,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 174578,
-    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/b59f5e0745c407ca7114fe90ab9c791f4fd4fa75/bin/end_device/SWITCH_ZEMISMART_1_TS0012_END_DEVICE/tlc_switch-1.3.0-47097fdfc-from_tuya.zigbee",
+    "fileSize": 174754,
+    "url": "https://github.com/HobboRobin/tuya-zigbee-switch-with-metering/raw/refs/heads/main/bin/end_device/SWITCH_ZEMISMART_1_TS0012_END_DEVICE/tlc_switch-1.3.1-713c7186a-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "d0b3f79086b3f0d4bbf47953f509ea1afda8f93d588d4734d5cffc6b61c15be33a30c002c26a9b04b3d8ec631c6dfa134e4566fe552e84fd1b540856d4a5f803",
+    "sha512": "cb3d33b38bcf9eee37a8c720f4bcd15dfd071de9aa3be3338e0de8e4296a3bbff337208e495a2e562dc2ed98e0ac83644025648ac1a8a8bbe92fc76e03f67051",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zmlunnhy",
