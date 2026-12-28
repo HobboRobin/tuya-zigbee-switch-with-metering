@@ -3,6 +3,7 @@
 #include "consts.h"
 #include "device_config/nvm_items.h"
 #include "hal/nvm.h"
+#include "hal/tasks.h"
 #include "hal/timer.h"
 #include "hal/printf_selector.h"
 #include "relay_cluster.h"
@@ -428,6 +429,82 @@ void electrical_measurement_cluster_callback_attr_write_trampoline(
     }
 }
 
+// ---- Settled-reading confirmation -------------------------------------------
+
+// How long the active power has to stay put before the acknowledged report
+// goes out. Longer than the 5 s minimum report interval Z2M configures, so the
+// stack's own report of the new value is out first, and a ramp (a projector
+// warming up, a kettle heating) is confirmed once, when it has settled.
+#define ELEC_MEAS_CONFIRM_DELAY_MS    10000
+// A move smaller than this is noise, not a new level. Matches the reportable
+// change Z2M configures for activePower.
+#define ELEC_MEAS_CONFIRM_POWER_W     5
+
+// The stack reports a measurement change once, unacknowledged, and treats the
+// value as reported the moment the frame leaves. Readings that keep moving are
+// harmless - the next change is reported anyway. A reading that drops to a
+// level and stays there is not: if that one frame is lost, nothing reports it
+// again until the max interval, 10 h later. Observed on a Nous A1Z: a
+// projector switched to standby, apparent power and current followed, the
+// active power stayed at 37 W in Z2M for 8.5 hours while the plug measured
+// 0 W.
+//
+// Once the active power has settled at a new level, the readings are sent once
+// more, straight to the coordinator and with an APS acknowledgement, so the
+// stack retries them until they are delivered.
+static hal_task_t elec_meas_confirm_task;
+
+static void elec_meas_confirm_readings(void *arg) {
+    electrical_measurement_cluster_t *cluster =
+        (electrical_measurement_cluster_t *)arg;
+
+    if (!cluster)
+        return;
+
+    cluster->confirm_pending = 0;
+    hal_zigbee_status_t status = hal_zigbee_send_confirmed_report_to_coordinator(
+        cluster->endpoint, ZCL_CLUSTER_ELECTRICAL_MEASUREMENT,
+        ZCL_ATTR_ELEC_MEAS_ACTIVE_POWER);
+    if (status == HAL_ZIGBEE_ERR_SEND_FAILED) {
+        // No buffer for the frame right now: try again after another delay.
+        cluster->confirm_pending = 1;
+        hal_tasks_schedule(&elec_meas_confirm_task, ELEC_MEAS_CONFIRM_DELAY_MS);
+        return;
+    }
+    if (status != HAL_ZIGBEE_OK)
+        return; // not joined: the coordinator reads everything on join
+
+    hal_zigbee_send_confirmed_report_to_coordinator(
+        cluster->endpoint, ZCL_CLUSTER_ELECTRICAL_MEASUREMENT,
+        ZCL_ATTR_ELEC_MEAS_RMS_CURRENT);
+    hal_zigbee_send_confirmed_report_to_coordinator(
+        cluster->endpoint, ZCL_CLUSTER_ELECTRICAL_MEASUREMENT,
+        ZCL_ATTR_ELEC_MEAS_APPARENT_POWER);
+}
+
+// Called on every measurement update. Each move of the active power by at
+// least ELEC_MEAS_CONFIRM_POWER_W from the level the last confirmation was
+// scheduled for (re)starts the delay, so the confirmation goes out once the
+// reading has stopped moving - with the value it ended at.
+static void elec_meas_track_settled_power(electrical_measurement_cluster_t *cluster) {
+    int32_t delta = (int32_t)cluster->active_power - cluster->confirm_ref_power;
+
+    if (delta < 0)
+        delta = -delta;
+    if (delta < ELEC_MEAS_CONFIRM_POWER_W)
+        return;
+
+    if (elec_meas_confirm_task.handler == NULL) {
+        elec_meas_confirm_task.handler = elec_meas_confirm_readings;
+        elec_meas_confirm_task.arg     = cluster;
+        hal_tasks_init(&elec_meas_confirm_task);
+    }
+    cluster->confirm_ref_power = cluster->active_power;
+    cluster->confirm_pending   = 1;
+    hal_tasks_unschedule(&elec_meas_confirm_task);
+    hal_tasks_schedule(&elec_meas_confirm_task, ELEC_MEAS_CONFIRM_DELAY_MS);
+}
+
 void electrical_measurement_cluster_update(electrical_measurement_cluster_t *cluster) {
     if (!cluster || !cluster->meter)
         return;
@@ -444,6 +521,7 @@ void electrical_measurement_cluster_update(electrical_measurement_cluster_t *clu
         elec_meas_derive_power(data.voltage, data.current, data.power,
                                &cluster->apparent_power,
                                &cluster->reactive_power, &cluster->power_factor);
+        elec_meas_track_settled_power(cluster);
     }
 
     elec_meas_run_overload_protection(cluster, &data);

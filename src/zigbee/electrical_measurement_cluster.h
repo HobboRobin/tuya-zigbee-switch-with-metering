@@ -56,6 +56,11 @@ typedef struct {
     uint16_t              overload_reconnect_delay;
     uint8_t               overload_alarm;
     hal_zigbee_attribute  attr_infos[27];
+    // Settled-reading confirmation (see elec_meas_track_settled_power): the
+    // active power the pending confirmation was scheduled for, and whether one
+    // is pending.
+    int16_t               confirm_ref_power;
+    uint8_t               confirm_pending;
     uint32_t              last_report_time;
     uint16_t              last_reported_voltage;
     uint16_t              last_reported_current;

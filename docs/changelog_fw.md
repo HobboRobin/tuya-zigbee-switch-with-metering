@@ -74,6 +74,13 @@ Please describe what you are working on, under ## Upcoming
 ### Bugs
 
 - **Fixed**
+  - **A power reading could stay stale for up to 10 hours.** A measurement
+    change is reported once, unacknowledged, and a reading that then stays put
+    is not reported again before the 10 h max interval - so one lost frame left
+    Z2M showing 37 W from a projector in standby all night, while apparent
+    power and current, which kept moving, were right. Once the active power has
+    settled at a new level for 10 s, power, current and apparent power are now
+    sent once more straight to the coordinator and retried until acknowledged.
   - **A relay could switch without Z2M noticing.** The stack reports a relay
     change once, unacknowledged, and does not repeat it for hours, so one lost
     frame left Z2M showing the old state while the power readings from the same
